@@ -1,0 +1,18 @@
+{
+  "semi": true,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "printWidth": 120,
+  "trailingComma": "all",
+  "singleAttributePerLine": false,
+  "htmlWhitespaceSensitivity": "css",
+  "bracketSameLine": false,
+  "overrides": [
+    {
+      "files": ["*.html", "*.css", "*.js"],
+      "options": {
+        "singleQuote": false
+      }
+    }
+  ]
+}
