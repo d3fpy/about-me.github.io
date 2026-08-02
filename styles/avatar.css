@@ -1,0 +1,26 @@
+.avatar {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  margin: 0 auto 22px;
+  background: #16181c;
+  border: 2px solid var(--amber);
+  box-shadow: 0 0 30px -6px var(--amber-glow);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.avatar .placeholder {
+  font-weight: 800;
+  font-size: 26px;
+  color: var(--amber);
+  letter-spacing: -0.5px;
+}
