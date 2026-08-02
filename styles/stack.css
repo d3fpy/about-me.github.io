@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.skills {
+  margin: 18px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line, rgba(255,255,255,0.1));
+  text-align: center;
+}
+
+.skills-title {
+  display: block;
+  font-family: "Press Start 2P", system-ui;
+  font-size: 7.5px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim, #8a8a86);
+  margin-bottom: 10px;
+}
+
+.skills-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.skills-row svg {
+  width: 19px;
+  height: 19px;
+  color: var(--text-dim, #8a8a86);
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.skills-row svg:hover {
+  color: var(--amber, #ffb545);
+  transform: translateY(-2px);
+}
