@@ -1,0 +1,18 @@
+.card {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 360px;
+  background: var(--panel);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 40px 32px;
+  text-align: center;
+  transform: scale(1.5);
+  transform-origin: center center;
+  box-shadow:
+    0 30px 60px -20px rgba(0, 0, 0, 0.6),
+    0 0 60px -20px var(--amber-glow);
+}
